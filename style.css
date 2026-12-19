@@ -1,0 +1,60 @@
+input[type="text"] {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 80px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px auto;
+    width: 350px;
+}
+
+li {
+    background-color: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+li span {
+    flex: 1;
+    text-align: left;
+}
+
+li input[type="checkbox"] {
+    cursor: pointer;
+}
+
+li button {
+    background-color: red;
+    padding: 8px 12px;
+}
